@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Оформление заказа — ГРАНАТ, Абакан</title>
+  <meta name="description" content="Оформление заказа в магазине «ГРАНАТ»: доставка по Абакану, банковский перевод или оплата при получении.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="checkout">
+
+  <div class="topbar">
+    <div class="container">
+      <span>📍 г. Абакан, ул. Северная, 17, ТЦ «Абакан Плаза», 2 этаж</span>
+      <span>Ежедневно 10:00–20:00 · <strong>☎ +7 (3902) 22-41-08</strong></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">Г</span>
+        <span class="logo-text">ГРАНАТ<small>мужская одежда · Абакан</small></span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">О нас</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="account.html">Мой аккаунт</a>
+      </nav>
+      <form class="header-search" action="catalog.html" method="get">
+        <input type="search" name="s" placeholder="Поиск товаров…" aria-label="Поиск товаров">
+        <button type="submit">Найти</button>
+      </form>
+      <a href="cart.html" class="cart-link">Корзина <span id="cart-count" class="cart-count">0</span></a>
+      <button class="mobile-toggle" aria-label="Меню">☰</button>
+    </div>
+  </header>
+
+  <main class="container" style="padding-bottom:72px">
+    <div class="breadcrumbs"><a href="index.html">Главная</a><span>›</span><a href="cart.html">Корзина</a><span>›</span><span>Оформление заказа</span></div>
+    <div class="section-head" style="margin:18px 0 30px">
+      <span class="eyebrow">WooCommerce · Checkout</span>
+      <h1>Оформление заказа</h1>
+      <p>Заполните данные — мы соберём заказ и свяжемся с вами для подтверждения.</p>
+    </div>
+
+    <div id="checkout-content">
+      <form id="checkout-form" class="checkout-grid">
+        <div>
+          <div class="checkout-card">
+            <h3>1. Данные покупателя</h3>
+            <div class="field-row">
+              <div class="field"><label for="first">Имя *</label><input id="first" name="first" required placeholder="Иван"></div>
+              <div class="field"><label for="last">Фамилия *</label><input id="last" name="last" required placeholder="Петров"></div>
+            </div>
+            <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required placeholder="ivan@example.ru"></div>
+            <div class="field"><label for="phone">Телефон *</label><input id="phone" name="phone" type="tel" required placeholder="+7 (999) 000-00-00"></div>
+          </div>
+
+          <div class="checkout-card">
+            <h3>2. Адрес доставки</h3>
+            <div class="field">
+              <label for="country">Регион</label>
+              <select id="country" name="country">
+                <option>Республика Хакасия</option>
+                <option>Красноярский край</option>
+                <option>Другой регион</option>
+              </select>
+            </div>
+            <div class="field"><label for="city">Город *</label><input id="city" name="city" required value="Абакан"></div>
+            <div class="field"><label for="address">Улица, дом, квартира *</label><input id="address" name="address" required placeholder="ул. Северная, 17, кв. 42"></div>
+            <div class="field"><label for="postcode">Почтовый индекс</label><input id="postcode" name="postcode" placeholder="655000"></div>
+            <div class="field"><label for="comments">Комментарий к заказу</label><textarea id="comments" name="comments" rows="3" placeholder="Например, позвоните за час до доставки"></textarea></div>
+          </div>
+
+          <div class="checkout-card">
+            <h3>3. Способ доставки</h3>
+            <label class="radio-row"><input type="radio" name="delivery" value="free" checked>
+              <span><b>Бесплатная доставка</b><small>Для заказов от 2000 ₽ по г. Абакану</small></span></label>
+            <label class="radio-row"><input type="radio" name="delivery" value="paid">
+              <span><b>Платная доставка — 300 ₽</b><small>Фиксированная стоимость, зона «Россия» / г. Абакан</small></span></label>
+            <label class="radio-row"><input type="radio" name="delivery" value="pickup">
+              <span><b>Самовывоз из магазина — 0 ₽</b><small>г. Абакан, ул. Северная, 17, ТЦ «Абакан Плаза», 2 этаж</small></span></label>
+          </div>
+
+          <div class="checkout-card">
+            <h3>4. Способ оплаты</h3>
+            <label class="radio-row"><input type="radio" name="payment" value="bacs" checked>
+              <span><b>Банковский перевод (BACS)</b><small>Реквизиты пришлём на email после подтверждения заказа</small></span></label>
+            <label class="radio-row"><input type="radio" name="payment" value="cod">
+              <span><b>Оплата при доставке</b><small>Наличными или картой курьеру — для тестового заказа</small></span></label>
+          </div>
+        </div>
+
+        <aside class="summary-box">
+          <h3>Ваш заказ</h3>
+          <div id="checkout-lines"></div>
+          <div class="summary-row" style="margin-top:14px"><span>Товары</span><span id="order-subtotal">0 ₽</span></div>
+          <div class="summary-row"><span>Доставка</span><span id="order-shipping">0 ₽</span></div>
+          <div class="summary-row total"><span>Итого</span><b id="order-total">0 ₽</b></div>
+          <button class="btn btn--red btn--block" style="margin-top:20px" type="submit">Разместить заказ</button>
+          <p class="muted" style="font-size:12px;margin-top:14px">Нажимая кнопку, вы соглашаетесь с условиями магазина. Данные сохраняются только в вашем браузере (демо-режим).</p>
+        </aside>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo"><span class="logo-mark">Г</span><span class="logo-text">ГРАНАТ<small>мужская одежда · Абакан</small></span></a>
+          <p style="margin-top:16px">Брендовые и обычные вещи для города. Примерка, доставка, честные цены.</p>
+        </div>
+        <div><h4>Покупателям</h4><a href="catalog.html">Каталог</a><br><a href="cart.html">Корзина</a><br><a href="checkout.html">Оформление заказа</a><br><a href="account.html">Мой аккаунт</a></div>
+        <div><h4>О магазине</h4><a href="about.html">О нас</a><br><a href="contacts.html">Контакты</a><br><a href="contacts.html">Доставка и оплата</a></div>
+        <div><h4>Адрес</h4>г. Абакан<br>ул. Северная, 17<br>ТЦ «Абакан Плаза», 2 этаж<br><br><strong style="color:#fff">+7 (3902) 22-41-08</strong></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year">2026</span> Магазин «ГРАНАТ», г. Абакан</span><span>Сделано по плану практической работы №6 · WordPress / WooCommerce (прототип)</span></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>
