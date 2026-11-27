@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Корзина — ГРАНАТ, Абакан</title>
+  <meta name="description" content="Корзина магазина мужской одежды «ГРАНАТ» в Абакане. Товары, количество, итог и оформление заказа.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="cart">
+
+  <div class="topbar">
+    <div class="container">
+      <span>📍 г. Абакан, ул. Северная, 17, ТЦ «Абакан Плаза», 2 этаж</span>
+      <span>Ежедневно 10:00–20:00 · <strong>☎ +7 (3902) 22-41-08</strong></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">Г</span>
+        <span class="logo-text">ГРАНАТ<small>мужская одежда · Абакан</small></span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">О нас</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="account.html">Мой аккаунт</a>
+      </nav>
+      <form class="header-search" action="catalog.html" method="get">
+        <input type="search" name="s" placeholder="Поиск товаров…" aria-label="Поиск товаров">
+        <button type="submit">Найти</button>
+      </form>
+      <a href="cart.html" class="cart-link">Корзина <span id="cart-count" class="cart-count">0</span></a>
+      <button class="mobile-toggle" aria-label="Меню">☰</button>
+    </div>
+  </header>
+
+  <main class="container" style="padding-bottom:72px">
+    <div class="breadcrumbs"><a href="index.html">Главная</a><span>›</span><span>Корзина</span></div>
+    <div class="section-head" style="margin:18px 0 30px">
+      <span class="eyebrow">WooCommerce</span>
+      <h1>Корзина</h1>
+      <p>Проверьте товары, размеры и цвета перед оформлением заказа.</p>
+    </div>
+
+    <div class="cart-layout">
+      <div id="cart-items"></div>
+      <aside class="summary-box" id="cart-summary"></aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo"><span class="logo-mark">Г</span><span class="logo-text">ГРАНАТ<small>мужская одежда · Абакан</small></span></a>
+          <p style="margin-top:16px">Брендовые и обычные вещи для города. Примерка, доставка, честные цены.</p>
+        </div>
+        <div><h4>Покупателям</h4><a href="catalog.html">Каталог</a><br><a href="cart.html">Корзина</a><br><a href="checkout.html">Оформление заказа</a><br><a href="account.html">Мой аккаунт</a></div>
+        <div><h4>О магазине</h4><a href="about.html">О нас</a><br><a href="contacts.html">Контакты</a><br><a href="contacts.html">Доставка и оплата</a></div>
+        <div><h4>Адрес</h4>г. Абакан<br>ул. Северная, 17<br>ТЦ «Абакан Плаза», 2 этаж<br><br><strong style="color:#fff">+7 (3902) 22-41-08</strong></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year">2026</span> Магазин «ГРАНАТ», г. Абакан</span><span>Сделано по плану практической работы №6 · WordPress / WooCommerce (прототип)</span></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>
